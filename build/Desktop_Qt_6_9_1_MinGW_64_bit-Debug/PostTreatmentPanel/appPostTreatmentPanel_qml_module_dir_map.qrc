@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/PostTreatmentPanel">D:/qml/PostTreatmentPanel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/PostTreatmentPanel</file>
+
+  </qresource>
+</RCC>

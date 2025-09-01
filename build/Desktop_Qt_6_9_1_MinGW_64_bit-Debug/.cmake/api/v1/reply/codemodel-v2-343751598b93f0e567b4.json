@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-df114aa7e21df7df7d56.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "PostTreatmentPanel",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-b9ab89082e3d92d61e8f.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-6791ef4b032280ffb9cd.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-72cbf564244c5a0cb6ae.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-c688a268cd016be122c9.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-0d3ae3cacca53298cb24.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel-Debug-bce17c080096bd7cc80c.json",
+					"name" : "appPostTreatmentPanel",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_autogen-Debug-0f65415372cb36463480.json",
+					"name" : "appPostTreatmentPanel_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_autogen_timestamp_deps-Debug-e6ab54dc70ff208af2b2.json",
+					"name" : "appPostTreatmentPanel_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_copy_qml-Debug-16edeb66c5337e42c379.json",
+					"name" : "appPostTreatmentPanel_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_copy_res-Debug-f2e56ffc2219dbbd761f.json",
+					"name" : "appPostTreatmentPanel_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_qmlimportscan-Debug-0128f1052d93cdc7b39f.json",
+					"name" : "appPostTreatmentPanel_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_qmllint-Debug-eeccb10e9b1fccea2d00.json",
+					"name" : "appPostTreatmentPanel_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_qmllint_json-Debug-85582586354cc2e80204.json",
+					"name" : "appPostTreatmentPanel_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_qmllint_module-Debug-38eeef2609d404014944.json",
+					"name" : "appPostTreatmentPanel_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appPostTreatmentPanel_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appPostTreatmentPanel_qmltyperegistration-Debug-447a72c7aeeb306245bd.json",
+					"name" : "appPostTreatmentPanel_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appPostTreatmentPanel_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appPostTreatmentPanel_aotstats_target-Debug-41de40438bb45fb7996d.json",
+					"name" : "module_appPostTreatmentPanel_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qml/PostTreatmentPanel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/qml/PostTreatmentPanel"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
